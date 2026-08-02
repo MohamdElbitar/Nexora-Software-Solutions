@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Software Solutions",
+  "description": "Corporate website for Nexora Software Solutions, a software company based in Egypt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
